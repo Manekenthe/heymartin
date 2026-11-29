@@ -703,3 +703,10 @@ button {
   border-radius: 4px;
   object-fit: cover;
 }
+
+/* ---------- "More" odkaz pod sekcí (Last Played, Last Watched) ----------
+   Používá stávající komponentu .link, jen je zarovnaný s titulky položek. */
+.more-link {
+  align-self: flex-start; /* odkaz nesmí být přes celou šířku sloupce */
+  margin-left: 48px; /* 24px ikona + 24px mezera = stejný začátek jako titulek položky; 0 = zarovnat doleva */
+}
